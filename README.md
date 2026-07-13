@@ -45,9 +45,7 @@ Aqui compartilho meus projetos, estudos e minha evolução na jornada como desen
 ## 📈 GitHub Stats
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=lucasreissvn&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasreissvn&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lucasreissvn&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
 
 </div>
 
